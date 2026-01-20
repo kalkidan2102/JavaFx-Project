@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.RegistrationController"
+      spacing="25"
+      style="-fx-background-color: linear-gradient(to bottom right, #0b1220, #1b2a44);
+             -fx-padding: 40;">
+
+    <VBox spacing="10">
+        <Text text="Create Account"
+              style="-fx-fill: white;
+                     -fx-font-size: 34px;
+                     -fx-font-weight: 900;" />
+
+        <Text text="Register your user profile to access LibroFlow"
+              style="-fx-fill: rgba(255,255,255,0.75);
+                     -fx-font-size: 14px;" />
+    </VBox>
+
+    <GridPane hgap="30" vgap="18">
+        <VBox GridPane.columnIndex="0" GridPane.rowIndex="0">
+            <Label text="FULL NAME" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <TextField fx:id="nameField"
+                       promptText="John Doe"
+                       style="-fx-background-color: rgba(255,255,255,0.06);
+                              -fx-text-fill: white;
+                              -fx-border-color: rgba(255,255,255,0.14);
+                              -fx-border-radius: 12;
+                              -fx-background-radius: 12;
+                              -fx-padding: 12;" />
+        </VBox>
+
+        <VBox GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <Label text="EMAIL" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <TextField fx:id="emailField"
+                       promptText="john@example.com"
+                       style="-fx-background-color: rgba(255,255,255,0.06);
+                              -fx-text-fill: white;
+                              -fx-border-color: rgba(255,255,255,0.14);
+                              -fx-border-radius: 12;
+                              -fx-background-radius: 12;
+                              -fx-padding: 12;" />
+        </VBox>
+
+        <VBox GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <Label text="USERNAME" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <TextField fx:id="usernameField"
+                       promptText="johndoe"
+                       style="-fx-background-color: rgba(255,255,255,0.06);
+                              -fx-text-fill: white;
+                              -fx-border-color: rgba(255,255,255,0.14);
+                              -fx-border-radius: 12;
+                              -fx-background-radius: 12;
+                              -fx-padding: 12;" />
+        </VBox>
+
+        <VBox GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <Label text="PHONE" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <TextField fx:id="phoneField"
+                       promptText="+251 9XX XXX XXX"
+                       style="-fx-background-color: rgba(255,255,255,0.06);
+                              -fx-text-fill: white;
+                              -fx-border-color: rgba(255,255,255,0.14);
+                              -fx-border-radius: 12;
+                              -fx-background-radius: 12;
+                              -fx-padding: 12;" />
+        </VBox>
+
+        <VBox GridPane.columnIndex="0" GridPane.rowIndex="2">
+            <Label text="PASSWORD" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <PasswordField fx:id="passwordField"
+                           promptText="••••••••"
+                           style="-fx-background-color: rgba(255,255,255,0.06);
+                                  -fx-text-fill: white;
+                                  -fx-border-color: rgba(255,255,255,0.14);
+                                  -fx-border-radius: 12;
+                                  -fx-background-radius: 12;
+                                  -fx-padding: 12;" />
+        </VBox>
+
+        <VBox GridPane.columnIndex="1" GridPane.rowIndex="2">
+            <Label text="CONFIRM PASSWORD" style="-fx-text-fill: rgba(255,255,255,0.85); -fx-font-weight: 700;" />
+            <PasswordField fx:id="confirmField"
+                           promptText="••••••••"
+                           style="-fx-background-color: rgba(255,255,255,0.06);
+                                  -fx-text-fill: white;
+                                  -fx-border-color: rgba(255,255,255,0.14);
+                                  -fx-border-radius: 12;
+                                  -fx-background-radius: 12;
+                                  -fx-padding: 12;" />
+        </VBox>
+    </GridPane>
+
+    <HBox spacing="15">
+        <Button text="REGISTER"
+                onAction="#onRegister"
+                style="-fx-background-color: linear-gradient(to right, #7c5cff, #2ec0ff);
+                       -fx-text-fill: white;
+                       -fx-font-weight: 900;
+                       -fx-background-radius: 14;
+                       -fx-border-radius: 14;
+                       -fx-padding: 14 30;
+                       -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 12, 0, 0, 6);" />
+
+        <Button text="CLEAR"
+                onAction="#onClear"
+                style="-fx-background-color: transparent;
+                       -fx-text-fill: rgba(255,255,255,0.85);
+                       -fx-font-weight: 800;
+                       -fx-border-color: rgba(255,255,255,0.14);
+                       -fx-border-width: 1;
+                       -fx-background-radius: 14;
+                       -fx-border-radius: 14;
+                       -fx-padding: 14 30;" />
+    </HBox>
+
+    <Hyperlink text="Already have an account? Login"
+               onAction="#onBack"
+               style="-fx-text-fill: rgba(255,255,255,0.6); -fx-font-size: 13px;"/>
+
+    <Text fx:id="statusText"
+          style="-fx-fill: rgba(255,255,255,0.75);
+                 -fx-font-size: 12px;" />
+</VBox>

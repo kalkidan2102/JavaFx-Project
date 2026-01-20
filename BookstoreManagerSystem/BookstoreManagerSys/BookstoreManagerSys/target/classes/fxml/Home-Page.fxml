@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="bookstoremanagersys.controller.HomeController"
+            style="-fx-background-color: #0f172a;">
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox spacing="20"
+              alignment="CENTER_LEFT"
+              style="-fx-padding: 16;
+                     -fx-background-color: #020617;">
+
+            <ImageView fitWidth="40" fitHeight="40" preserveRatio="true">
+                <image>
+                    <Image url="@/icons/book.png"/>
+                </image>
+            </ImageView>
+
+            <Text text="LibroFlow"
+                  style="-fx-fill: white;
+                         -fx-font-size: 22px;
+                         -fx-font-weight: 900;"/>
+
+            <Pane HBox.hgrow="ALWAYS"/>
+
+            <Button text="Login" onAction="#goToLogin"/>
+            <Button text="Register" onAction="#goToRegister"/>
+        </HBox>
+    </top>
+
+    <!-- CENTER -->
+    <center>
+        <VBox spacing="30"
+              alignment="CENTER"
+              style="-fx-padding: 40;">
+
+            <Text text="Welcome to LibroFlow"
+                  style="-fx-fill: white;
+                         -fx-font-size: 36px;
+                         -fx-font-weight: 900;"/>
+
+            <Text text="Smart Bookstore Management System"
+                  style="-fx-fill: rgba(255,255,255,0.75);
+                         -fx-font-size: 16px;"/>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Browse Books"
+                        onAction="#goToCatalog"
+                        style="-fx-font-size: 16;
+                               -fx-background-color: #2563eb;
+                               -fx-text-fill: white;
+                               -fx-padding: 12 26;
+                               -fx-background-radius: 12;"/>
+
+                <Button text="Admin Dashboard"
+                        onAction="#goToAdmin"
+                        style="-fx-font-size: 16;
+                               -fx-background-color: #020617;
+                               -fx-border-color: #2563eb;
+                               -fx-border-width: 2;
+                               -fx-text-fill: white;
+                               -fx-padding: 12 26;
+                               -fx-background-radius: 12;
+                               -fx-border-radius: 12;"/>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

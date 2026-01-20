@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.CartController"
+      spacing="30"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <VBox spacing="15" HBox.hgrow="ALWAYS">
+        <Text text="Shopping Cart"
+              style="-fx-fill:white;
+                     -fx-font-size:24;
+                     -fx-font-weight:900;"/>
+
+        <ListView fx:id="cartList" VBox.vgrow="ALWAYS"/>
+
+        <HBox spacing="10">
+            <Button text="REMOVE" onAction="#remove"/>
+            <Button text="CLEAR" onAction="#clear"/>
+        </HBox>
+    </VBox>
+
+    <VBox spacing="20" prefWidth="300">
+        <Text text="Summary"
+              style="-fx-fill:white;
+                     -fx-font-size:20;
+                     -fx-font-weight:800;"/>
+
+        <Text fx:id="totalText" text="\$0.00" style="-fx-fill:white;"/>
+
+        <Button text="CHECKOUT" onAction="#checkout" maxWidth="Infinity"/>
+        <Button text="BACK TO DASHBOARD" onAction="#onBack" maxWidth="Infinity"/>
+    </VBox>
+</HBox>

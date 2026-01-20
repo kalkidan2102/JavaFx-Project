@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.InventoryController"
+      spacing="20"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Text text="Inventory Management"
+          style="-fx-fill:white;
+                 -fx-font-size:26;
+                 -fx-font-weight:900;"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="titleField" promptText="Title"/>
+        <TextField fx:id="authorField" promptText="Author"/>
+        <TextField fx:id="priceField" promptText="Price" prefWidth="80"/>
+        <TextField fx:id="stockField" promptText="Stock" prefWidth="80"/>
+        <Button text="ADD" onAction="#addBook"/>
+    </HBox>
+
+    <TableView fx:id="inventoryTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colTitle" text="TITLE" prefWidth="200"/>
+            <TableColumn fx:id="colAuthor" text="AUTHOR" prefWidth="150"/>
+            <TableColumn fx:id="colPrice" text="PRICE" prefWidth="80"/>
+            <TableColumn fx:id="colStock" text="STOCK" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="UPDATE STOCK" onAction="#updateStock"/>
+        <Button text="DELETE SELECTED" onAction="#deleteBook"/>
+        <Button text="BACK TO DASHBOARD" onAction="#onBack"/>
+    </HBox>
+</VBox>

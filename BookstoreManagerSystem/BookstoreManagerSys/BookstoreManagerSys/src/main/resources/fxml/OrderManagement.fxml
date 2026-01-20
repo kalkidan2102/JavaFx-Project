@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.OrderManagementController"
+      spacing="20"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Text text="Order Management"
+          style="-fx-fill:white;
+                 -fx-font-size:26;
+                 -fx-font-weight:900;"/>
+
+    <TableView fx:id="orderTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+            <TableColumn fx:id="colUser" text="USER ID" prefWidth="100"/>
+            <TableColumn fx:id="colAmount" text="AMOUNT" prefWidth="120"/>
+            <TableColumn fx:id="colStatus" text="STATUS" prefWidth="120"/>
+            <TableColumn fx:id="colDate" text="DATE" prefWidth="180"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <ComboBox fx:id="statusCombo" promptText="Select Status" prefWidth="150" style="-fx-font-size: 14px;"/>
+        <Button text="UPDATE STATUS" onAction="#updateStatus"/>
+        <Button text="BACK TO DASHBOARD" onAction="#onBack"/>
+    </HBox>
+</VBox>

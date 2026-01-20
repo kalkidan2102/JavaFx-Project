@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.SettingsController"
+      spacing="20"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <Text text="Application Settings"
+          style="-fx-fill:white;
+                 -fx-font-size:26;
+                 -fx-font-weight:900;"/>
+
+    <CheckBox text="Enable Notifications"/>
+    <CheckBox text="Dark Mode (Default)"/>
+
+    <HBox spacing="10">
+        <Button text="SAVE SETTINGS"/>
+        <Button text="BACK TO DASHBOARD" onAction="#onBack"/>
+    </HBox>
+</VBox>

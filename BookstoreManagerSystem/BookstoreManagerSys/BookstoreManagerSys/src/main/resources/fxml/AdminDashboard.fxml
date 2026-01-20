@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.libroflow.controller.AdminDashboardController"
+            style="-fx-background-color: #0b1220;">
+
+    <left>
+        <VBox spacing="12"
+              style="-fx-background-color: #121c30;
+                     -fx-padding: 30;
+                     -fx-pref-width: 240;">
+
+            <Text text="ADMIN PANEL"
+                  style="-fx-fill: white;
+                         -fx-font-size: 20;
+                         -fx-font-weight: 800;"/>
+
+            <Region minHeight="20"/>
+
+            <Button text="USER MANAGEMENT" onAction="#users" maxWidth="Infinity"/>
+            <Button text="INVENTORY" onAction="#inventory" maxWidth="Infinity"/>
+            <Button text="ORDER MANAGEMENT" onAction="#orders" maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="LOGOUT" onAction="#logout" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="25" style="-fx-padding: 40;">
+            <Text text="Admin Dashboard"
+                  style="-fx-fill: white;
+                         -fx-font-size: 28;
+                         -fx-font-weight: 900;"/>
+
+            <HBox spacing="20">
+                <VBox style="-fx-background-color:#1b2a44; -fx-padding:20; -fx-background-radius:14;"
+                      HBox.hgrow="ALWAYS">
+                    <Text text="Total Users" style="-fx-fill:white;"/>
+                    <Text fx:id="userCount" text="0" style="-fx-fill:white; -fx-font-size:24;"/>
+                </VBox>
+
+                <VBox style="-fx-background-color:#1b2a44; -fx-padding:20; -fx-background-radius:14;"
+                      HBox.hgrow="ALWAYS">
+                    <Text text="Total Sales" style="-fx-fill:white;"/>
+                    <Text fx:id="salesCount" text="\$0.00" style="-fx-fill:white; -fx-font-size:24;"/>
+                </VBox>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

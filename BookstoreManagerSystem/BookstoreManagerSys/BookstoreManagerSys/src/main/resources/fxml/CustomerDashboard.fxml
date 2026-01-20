@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.Region?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.CustomerDashboardController"
+      spacing="30"
+      alignment="CENTER"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <Text text="Welcome to LibroFlow"
+          style="-fx-fill:white;
+                 -fx-font-size:28;
+                 -fx-font-weight:900;"/>
+
+    <VBox spacing="15" alignment="CENTER">
+        <Button text="BOOK CATALOG" onAction="#catalog" prefWidth="250" style="-fx-font-size: 16px;"/>
+        <Button text="MY CART" onAction="#cart" prefWidth="250" style="-fx-font-size: 16px;"/>
+        <Button text="MY BOOKS" onAction="#myBooks" prefWidth="250" style="-fx-font-size: 16px;"/>
+        <Button text="ORDER HISTORY" onAction="#orders" prefWidth="250" style="-fx-font-size: 16px;"/>
+        <Region prefHeight="20"/>
+        <Button text="LOGOUT" onAction="#onLogout" prefWidth="250" style="-fx-background-color: #ff4d6d; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px;"/>
+    </VBox>
+</VBox>

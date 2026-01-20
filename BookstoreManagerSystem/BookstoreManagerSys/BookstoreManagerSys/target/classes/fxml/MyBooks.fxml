@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.MyBooksController"
+      spacing="20"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Text text="My Books"
+          style="-fx-fill:white;
+                 -fx-font-size:26;
+                 -fx-font-weight:900;"/>
+
+    <TableView fx:id="bookTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colTitle" text="TITLE" prefWidth="300"/>
+            <TableColumn fx:id="colAuthor" text="AUTHOR" prefWidth="250"/>
+        </columns>
+    </TableView>
+
+    <Button text="BACK TO DASHBOARD" onAction="#onBack"/>
+</VBox>

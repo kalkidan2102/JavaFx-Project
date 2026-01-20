@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.libroflow.controller.UserManagementController"
+      spacing="20"
+      style="-fx-background-color:#0b1220;">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Text text="User Management"
+          style="-fx-fill:white;
+                 -fx-font-size:26;
+                 -fx-font-weight:900;"/>
+
+    <TableView fx:id="userTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colUsername" text="USERNAME" prefWidth="200"/>
+            <TableColumn fx:id="colRole" text="ROLE" prefWidth="120"/>
+            <TableColumn fx:id="colActive" text="ACTIVE" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="BLOCK/UNBLOCK" onAction="#toggleBlockUser"/>
+        <Button text="REMOVE USER" onAction="#removeUser"/>
+        <Button text="BACK TO DASHBOARD" onAction="#onBack"/>
+    </HBox>
+</VBox>
